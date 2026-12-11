@@ -28,7 +28,7 @@ portfolio/
 ├─ index.html      메인 페이지
 ├─ css/style.css   스타일시트
 ├─ js/main.js      JavaScript
-└─ images/         이미지 (profile.svg)
+└─ images/         이미지 (profile.jpg)
 ```
 
 ## 실행 방법
@@ -45,7 +45,7 @@ portfolio/
 | `formEndpoint` | Formspree 주소를 넣으면 문의 폼이 실제 이메일로 전송됩니다 |
 | `typingPhrases` | Hero의 타이핑 문구 |
 
-프로필 사진은 `images/profile.svg` 대신 본인 사진을 넣고, `index.html`의 `img` 경로와 `alt`를 바꿉니다.
+프로필 사진은 `images/profile.jpg` 파일을 바꾸면 됩니다. 다른 파일 이름을 쓰면 `index.html`의 `img` 경로와 `alt`도 함께 바꿉니다.
 
 ## 기준값 (자유 변경 가능)
 
