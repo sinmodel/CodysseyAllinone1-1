@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- === 문서 머리(head) === -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="신재풍(신모델)의 자기소개 포트폴리오 웹페이지">
+  <title>신재풍 | 신모델의 소개 페이지</title>
+
+  <!-- 웹 폰트(Google Fonts)는 허용 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- 외부 스타일시트 / defer 속성으로 연결한 JavaScript -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- === 헤더 · 네비게이션 === -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="logo" href="#hero">신<span>모델</span></a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">소개</a></li>
+          <li><a class="nav-link" href="#skills">관심 분야</a></li>
+          <li><a class="nav-link" href="#projects">프로젝트</a></li>
+          <li><a class="nav-link" href="#contact">연락</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="다크 모드 전환">🌙</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mainNav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- === Hero === -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <p class="hero-hello">안녕하세요!</p>
+        <h1 class="hero-title">저는 <em>신재풍</em>,<br>별명은 신모델입니다.</h1>
+        <p class="hero-typing" aria-live="off"><span id="typingText">AI 교육에 푹 빠진 신모델입니다.</span><span class="cursor" aria-hidden="true">|</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+          <a class="btn btn-ghost" href="#contact">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- === About === -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-grid reveal">
+          <figure class="about-photo">
+            <img src="images/profile.svg" width="220" height="220" alt="신재풍의 프로필 이미지 (내 사진으로 바꿔 넣을 자리)">
+          </figure>
+          <div class="about-text">
+            <p>안녕하세요, 대전에 살고 있는 <strong>신재풍</strong>입니다. 예전에는 주변에서 "배우나 모델을 해보라"고 해서 별명이 <strong>신모델</strong>이었어요.</p>
+            <p>지금은 <strong>AI 교육</strong>에 푹 빠져 지내면서, '모델'이 AI 모델을 뜻하는 별명이 되었답니다. (믿거나 말거나요 ㅎㅎ)</p>
+            <p>마음을 채우는 건 교회음악과 교회미술, 몸을 채우는 건 걷기와 조깅, 그리고 트레이닝 운동입니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === Skills === -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Skills &amp; Interests</h2>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">🤖</span>
+            <h3>AI 교육</h3>
+            <p>생성형 AI를 쉽게 쓰는 법을 배우고 나눕니다.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">🌐</span>
+            <h3>웹 기초</h3>
+            <p>HTML · CSS · JavaScript를 처음부터 익히는 중입니다.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">🐙</span>
+            <h3>GitHub</h3>
+            <p>저장소를 만들고 GitHub Pages로 배포해 봅니다.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">🎵</span>
+            <h3>교회음악</h3>
+            <p>찬양과 예배 음악을 좋아합니다.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">🎨</span>
+            <h3>교회미술</h3>
+            <p>예배 공간과 성경 이야기를 담은 미술에 관심이 많습니다.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">💪</span>
+            <h3>건강 습관</h3>
+            <p>걷기, 조깅, 트레이닝으로 몸을 단단하게 가꿉니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- === Projects === -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <div class="filter-bar" id="filterBar" role="group" aria-label="언어별 필터" hidden></div>
+        <div class="project-area" id="projectArea" aria-live="polite" aria-busy="true"></div>
+      </div>
+    </section>
+
+    <!-- === Contact === -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="홍길동" aria-describedby="nameError">
+            <p class="error-msg" id="nameError" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="hello@example.com" aria-describedby="emailError">
+            <p class="error-msg" id="emailError" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" placeholder="전하고 싶은 말을 적어 주세요." aria-describedby="messageError"></textarea>
+            <p class="error-msg" id="messageError" role="alert"></p>
+          </div>
+          <div class="form-actions">
+            <p class="form-status" id="formStatus" role="status"></p>
+            <button class="btn btn-primary" type="submit">보내기</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- === Footer === -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 신재풍 (신모델). All rights reserved.</p>
+      <ul class="social-list">
+        <li><a id="githubLink" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- === 스크롤 탑 버튼 === -->
+  <button class="scroll-top" id="scrollTopBtn" type="button" aria-label="맨 위로 이동">↑</button>
+
+</body>
+</html>
