@@ -9,9 +9,7 @@
 
 | 데스크톱 | 모바일 | 다크 모드 |
 | --- | --- | --- |
-|![데스크톱](images/screenshot-desktop.png)|![모바일](images/screenshot-mobile.png)|![다크 모드](images/screenshot-dark.png)|   
-
-(배포 후 Chrome 개발자 도구로 캡처해 위 파일명으로 `images/` 폴더에 넣으면 됩니다.)
+|![데스크톱](portfolio/images/screenshot-desktop.png)|![모바일](portfolio/images/screenshot-mobile.png)|![다크 모드](portfolio/images/screenshot-dark.png)|
 
 ## 사용 기술
 
