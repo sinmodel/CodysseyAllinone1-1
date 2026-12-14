@@ -2,9 +2,9 @@
 
 신재풍(별명: 신모델)의 반응형 자기소개 포트폴리오입니다. 외부 라이브러리 없이 **순수 HTML / CSS / JavaScript**만으로 만들었습니다.
 
+- GitHub 저장소: https://github.com/sinmodel/CodysseyAllinone1-1
 - 배포 URL: https://sinmodel.github.io/CodysseyAllinone1-1/portfolio/
 - 코딩 순서표(메뉴판): https://sinmodel.github.io/CodysseyAllinone1-1/portfolio/코딩순서표-메뉴판.html
-- GitHub 저장소: https://github.com/sinmodel/CodysseyAllinone1-1
 
 ## 스크린샷
 
