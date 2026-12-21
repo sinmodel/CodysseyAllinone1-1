@@ -14,12 +14,12 @@
 
 | index.html |           |             |
 | --- | --- | --- |
-|![인덱스](images/screenshot-index.png)|![인덱스](images/1goodmodel.png)|![인덱스](images/2goodmodel.png)|   
-|![인덱스](images/3goodmodel.png)|![인덱스](images/4goodmodel.png)|![인덱스](images/5goodmodel.png)|   
-|![인덱스](images/6goodmodel.png)|![인덱스](images/7goodmodel.png)|![인덱스](images/8goodmodel.png)|  
+|![인덱스](portfolio/images/screenshot-index.png)|![인덱스](portfolio/images/1goodmodel.png)|![인덱스](portfolio/images/2goodmodel.png)|   
+|![인덱스](portfolio/images/3goodmodel.png)|![인덱스](portfolio/images/4goodmodel.png)|![인덱스](portfolio/images/5goodmodel.png)|   
+|![인덱스](portfolio/images/6goodmodel.png)|![인덱스](portfolio/images/7goodmodel.png)|![인덱스](portfolio/images/8goodmodel.png)|  
 
 |코딩순서표-메뉴판.html |
-|![코딩메뉴판](images/screenshot-코딩순서표-메뉴판.png)| 
+|![코딩메뉴판](portfolio/images/screenshot-코딩순서표-메뉴판.png)| 
 
 ## 사용 기술
 
