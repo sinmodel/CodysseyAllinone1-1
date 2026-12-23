@@ -5,7 +5,7 @@
 - GitHub 저장소: https://github.com/sinmodel/CodysseyAllinone1-1
 - 배포 URL: https://sinmodel.github.io/CodysseyAllinone1-1/portfolio
 - 코딩 순서표(메뉴판): https://sinmodel.github.io/CodysseyAllinone1-1/portfolio/코딩순서표-메뉴판.html
-
+https://github.com/sinmodel/CodysseyAllinone1-1/blob/main/portfolio/index.html
 ## 스크린샷
 
 | 데스크톱 | 모바일 | 다크 모드 |
