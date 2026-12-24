@@ -8,7 +8,7 @@
 
 ## 스크린샷
 
-| 데스크톱 | 모바일 | 다크 모드 |
+| 데스크 톱 | 모바일 | 다크 모드 |
 | --- | --- | --- |
 |![데스크톱](portfolio/images/screenshot-desktop.png)|![모바일](portfolio/images/screenshot-mobile.png)|![다크 모드](portfolio/images/screenshot-dark.png)|
 
